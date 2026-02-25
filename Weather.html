@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Real-time Weather Forecast</title>
+  <link rel="stylesheet" href="Weather.css">
+  </head>
+<body class="clear">
+  <div class="card" id="app">
+    <div class="left">
+      <header>
+        <div style="flex:1">
+          <div class="search">
+            <input id="cityInput" type="text" placeholder="Enter city or use Geo location (e.g. London, 94040)" value="New Delhi" />
+            <button id="searchBtn">Get Weather</button>
+           
+          </div>
+        </div>
+      </header>
+
+      <main style="margin-top:14px">
+        <div class="location">
+          <div>
+            <h2 id="locationName">—</h2>
+            <div class="small" id="timeLocal">—</div>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:16px;margin-top:12px">
+          <div>
+            <div class="temp" id="tempC">--°C</div>
+            <div class="condition" id="conditionText">—</div>
+            <div class="small" id="feelsLike">—</div>
+          </div>
+          <div style="margin-left:auto;text-align:right">
+            <img id="conditionIcon" src="" alt="icon" style="width:96px;height:96px" />
+          </div>
+        </div>
+
+        <div class="meta" id="metaRow">
+          <div class="chip" id="humidityChip">Humidity: --%</div>
+          <div class="chip" id="windChip">Wind: -- kph</div>
+          <div class="chip" id="precipChip">Precip: -- mm</div>
+          
+        </div>
+
+        
+      </main>
+    </div>
+
+    <div class="right">
+      <div class="grid" id="statsGrid">
+        <div class="stat">
+          <h4>Temperature</h4>
+          <p id="tempF">-- °F</p>
+        </div>
+        <div class="stat">
+          <h4>Humidity</h4>
+          <p id="humidity">-- %</p>
+        </div>
+        <div class="stat">
+          <h4>Wind</h4>
+          <p id="wind">-- kph</p>
+        </div>
+
+        <div class="stat">
+          <h4>Rain Probability</h4>
+          <p id="rainProb">-- %</p>
+        </div>
+        <div class="stat">
+          <h4>Precipitation</h4>
+          <p id="precip">-- mm</p>
+        </div>
+        <div class="stat">
+          <h4>Feels like</h4>
+          <p id="feels">-- °C</p>
+        </div>
+      </div>
+
+      <div class="more" style="margin-top:12px">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h4 style="margin:0">Air Quality (AQI)</h4>
+          <div class="small" id="aqiIndex">—</div>
+        </div>
+        <div style="display:flex;gap:12px;margin-top:8px;align-items:center">
+          <div style="width:14px;height:14px;border-radius:4px;background:#3ac569"></div>
+          <div style="flex:1">
+            <div class="aqi">
+              <div class="bar" id="aqiBar"></div>
+            </div>
+            <div class="small" id="aqiDetails">—</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:14px">
+        <h4 style="margin-bottom:8px">Other details</h4>
+        <div class="small" id="otherDetails">—</div>
+      </div>
+    </div>
+  </div>
+  <script src="Weather.js"></script>
+  </body>
+</html> 
